@@ -1,0 +1,1809 @@
+﻿PHẦN I. THỂ THỨC MÙA GIẢI LMHT 2026
+Danh sách các đội và điểm:
++ LPL(1431): BLG(1611), IG(1562), AL(1400), TES(1383), NIP(1364), WBG(1329), JDG(1325), WE(1297), LGD(1274), LNG(1236), TT(1208), EDG(1194), OMG(1147), UP(1137)
++ LCK(1394): GEN(1610), HLE(1564), T1(1596), DK(1427), KT(1382), BFX(1255), NS(1216), BRO(1210), KRX(1164), DNS(1140)
++ LEC(1231): G2(1451), KC(1427), MKOI(1303), VIT(1250), FNC(1211), GX(1204), NAVI(1198), SHFT(1128), SK(1115), TH(1080)
++ LCS(1149): LYON(1414), TLAW(1357), C9(1315), FLY(1307), SEN(1191), SR(1178), DSG(1145), DIG(1101)
++ LCP(1338): TSW(1490), CFO(1324), GAM(1354), MVK(1310), DCG(1240), SHG(1157), GZ(1128), SGW(1222)
++ CBLOL(959): LOS(1273), FUR(1239), RED(1193), LOUD(1189), VKS(1171), PAIN(1149), FX(1094), LEV(1075)
+Thứ tự giải đấu:
+LOCK-IN -> SPLIT 1 – KHU VỰC -> FIRST STAND -> SPLIT 2 – KHU VỰC -> MSI -> EWC -> SPLIT 3 – KHU VỰC -> WORLDS + DCGI (song song)
+LOCK-IN
+Giải Lock-in 2026 là giải quốc tế mở đầu mùa giải, diễn ra trước Split 1.
+Các đội tham dự (64 đội):
+58 đội chính thức của 6 khu vực ở trên.
+6 đội khách mời (is_guest = 1, chỉ tham dự Lock-in 2026): LR (Los Ratones, rating 1110), DFM (DetonatioN FocusMe, 1074 — khách mời thay thế SGW), FAK (Frank Esports, 1120), NTH (Nothin’Here, 1050), FL (FENNEL, 1020), TGM (Team Gromp, 1000). SGW (Saigon Warriors, 1222) là đội chính thức LCP thay thế DFM trong hệ thống mùa giải 2026.
+Thể thức thi đấu:
+Single Elimination (loại trực tiếp) 64 đội, tổng cộng 63 trận.
+Bốc thăm ngẫu nhiên toàn bộ 64 đội một lần, không có ràng buộc khu vực hay hạt giống.
+Vòng 64, Vòng 32 và Vòng 16 dùng Bo3; Tứ kết, Bán kết và Chung kết dùng Bo5.
+Đội thắng mỗi trận đi tiếp; đội thua bị loại ngay.
+Lock-in không cấp suất quốc tế nào, không cộng Championship Points, không thay đổi rating và không ảnh hưởng tới các giải sau; các đội khách mời chỉ tham dự riêng giải này.
+SPLIT 1 – KHU VỰC
+LCK
+Regular Season – Vòng bảng
+10 đội tuyển tham dự.
+Thi đấu vòng tròn một lượt (Single Round Robin).
+Mỗi đội gặp 9 đội còn lại.
+Mỗi trận đấu sử dụng Bo3.
+Thắng được 1 điểm, thua được 0 điểm.
+Tổng cộng 45 trận đấu.
+/
+Xếp hạng và phân suất
+Thứ hạng
+Quyền tham dự
+
+Hạng 1
+Playoffs – Seed 1
+
+Hạng 2
+Playoffs – Seed 2
+
+Hạng 3
+Playoffs – Seed 3
+
+Hạng 4
+Playoffs – Seed 4
+
+Hạng 5
+Playoffs – Seed 5
+
+Hạng 6
+Playoffs – Seed 6
+
+Hạng 7–10
+Bị loại
+
+Nếu bằng điểm, lần lượt xét hiệu số ván thắng/thua, thành tích đối đầu và trận tie-break nếu cần.
+Playoffs – Top 6 (BO5)
+Sử dụng Double Elimination.
+Vòng 1 – Upper Bracket
+Match 1Seed 3 VS Seed 6
+Match 2Seed 4 VS Seed 5
+Seed 1 và Seed 2 được đặc cách vào vòng tiếp theo.
+Vòng 2 – Upper Bracket
+Seed 1 gặp đội thắng có thứ hạng thấp hơn.
+Seed 2 gặp đội thắng còn lại.
+Lower Bracket
+Các đội thua được chuyển xuống nhánh thua và có cơ hội tiếp tục cạnh tranh.
+Grand Final
+Hai đội xuất sắc nhất tranh chức vô địch bằng Bo5.
+Hình minh họa
+/
+Suất quốc tế
+Vô địch: First Seed.
+Á quân: Second Seed.
+Cả hai đại diện tham dự First Stand 2026
+LPL
+Regular Season – Vòng bảng
+14 đội tuyển tham dự.
+Thi đấu vòng tròn một lượt (Single Round Robin).
+Mỗi đội gặp 13 đối thủ còn lại.
+Mỗi trận đấu sử dụng Bo3.
+Thắng: 1 điểm.
+Thua: 0 điểm.
+Tổng số trận đấu:
+/
+Xếp hạng và phân suất
+Thứ hạng
+Kết quả
+
+Hạng 1
+Playoffs – Seed 1
+
+Hạng 2
+Playoffs – Seed 2
+
+Hạng 3
+Playoffs – Seed 3
+
+Hạng 4
+Playoffs – Seed 4
+
+Hạng 5
+Playoffs – Seed 5
+
+Hạng 6
+Playoffs – Seed 6
+
+Hạng 7
+Playoffs – Seed 7
+
+Hạng 8
+Playoffs – Seed 8
+
+Hạng 9–14
+Bị loại
+
+Nếu bằng điểm, lần lượt xét hiệu số ván thắng/thua, thành tích đối đầu và trận tie-break nếu cần.
+Playoffs – Top 8 (BO5)
+Double Elimination
+Tám đội tuyển xuất sắc nhất bước vào vòng loại trực tiếp.
+Upper Bracket – Vòng 1
+Match 1
+Seed 1 VS Seed 8
+Match 2
+Seed 4 VS Seed 5
+Match 3
+Seed 2 VS Seed 7
+Match 4
+Seed 3 VS Seed 6
+Upper Bracket – Vòng 2
+Bốn đội thắng vòng 1 tiếp tục thi đấu.
+Hai đội chiến thắng tiến vào Upper Bracket Final.
+Hai đội thất bại rơi xuống Lower Bracket.
+Lower Bracket
+Bốn đội thua vòng 1 thi đấu vòng đầu nhánh thua.
+Hai đội thắng tiếp tục gặp hai đội thua ở Upper Bracket Round 2.
+Các đội tiếp tục cạnh tranh qua những vòng loại trực tiếp.
+Đội thua bị loại, đội thắng được đi tiếp.
+Chung kết nhánh thắng và nhánh thua
+Upper Bracket Final: Xác định đội đầu tiên vào Grand Final.
+Lower Bracket Final: Xác định đội thứ hai vào Grand Final.
+Grand Final
+LPL Split 1 Grand Final
+Upper Bracket Winner VS Lower Bracket Winner
+Hình minh họa
+/
+LPL Split 1 Champion
+Suất tham dự quốc tế
+Thành tích
+Đại diện
+
+Vô địch LPL
+First Seed
+
+Á quân LPL
+Second Seed
+
+Hai đội đại diện LPL tham dự First Stand 2026
+LEC
+Thể thức thi đấu
+10 đội tham dự.
+Single Round Robin.
+Mỗi đội gặp 9 đội còn lại.
+Mỗi trận sử dụng Bo3.
+Thắng được 1 điểm, thua 0 điểm.
+Xếp hạng
+Thứ hạng
+Kết quả
+
+Hạng 1–8
+Vào Playoffs
+
+Hạng 9–10
+Bị loại
+
+Nếu bằng điểm, lần lượt xét hiệu số ván thắng/thua, thành tích đối đầu và trận tie-break nếu cần.
+Playoffs – Top 8 (BO5)
+Double Elimination
+Tám đội tuyển xuất sắc nhất bước vào vòng loại trực tiếp.
+Upper Bracket – Vòng 1
+Match 1
+Seed 1 VS Seed 8
+Match 2
+Seed 4 VS Seed 5
+Match 3
+Seed 2 VS Seed 7
+Match 4
+Seed 3 VS Seed 6
+Upper Bracket – Vòng 2
+Bốn đội thắng vòng 1 tiếp tục thi đấu.
+Hai đội chiến thắng tiến vào Upper Bracket Final.
+Hai đội thất bại rơi xuống Lower Bracket.
+Lower Bracket
+Bốn đội thua vòng 1 thi đấu vòng đầu nhánh thua.
+Hai đội thắng tiếp tục gặp hai đội thua ở Upper Bracket Round 2.
+Các đội tiếp tục cạnh tranh qua những vòng loại trực tiếp.
+Đội thua bị loại, đội thắng được đi tiếp.
+Chung kết nhánh thắng và nhánh thua
+Upper Bracket Final: Xác định đội đầu tiên vào Grand Final.
+Lower Bracket Final: Xác định đội thứ hai vào Grand Final.
+Grand Final
+Upper Bracket Winner VS Lower Bracket Winner
+Hình minh họa:
+/
+Đội vô địch LEC Split 1 tham dự First Stand
+LCS
+Thể thức thi đấu
+8 đội tham dự.
+Single Round Robin.
+Mỗi đội gặp 7 đội còn lại.
+Mỗi trận sử dụng Bo3.
+Thắng được 1 điểm, thua 0 điểm.
+Xếp hạng
+Thứ hạng
+Kết quả
+
+Hạng 1–6
+Vào Playoffs
+
+Hạng 7–8
+Bị loại
+
+Nếu bằng điểm, lần lượt xét hiệu số ván thắng/thua, thành tích đối đầu và trận tie-break nếu cần.
+Play off (BO5)
+Upper Bracket Round 1
+Seed 1 VS Seed 4
+Seed 2 VS Seed 3
+Đội thắng tiến vào vòng tiếp theo của nhánh thắng. Đội thua rơi xuống nhánh thua.
+Lower Bracket – Vòng đầu
+Hai đội Seed 5 và Seed 6 bắt đầu ở nhánh thua:
+Seed 5 gặp đội thua ở cặp seed 1 vs seed 4 
+Seed 6 gặp đội thua ở cặp seed 2 vs seed 3
+Hai đội phải thắng các trận loại trực tiếp để tiếp tục giải đấu.
+Đội thất bại bị loại khỏi Playoffs.
+Điểm khác biệt: hai đội này không có cơ hội rơi xuống nhánh thấp hơn nữa. Vì đã bắt đầu ở Lower Bracket, một trận thua đồng nghĩa với bị loại.
+Các vòng tiếp theo
+Các đội tiếp tục thi đấu theo cấu trúc:
+Upper Bracket Final: Xác định đội vào thẳng Grand Final.
+Lower Bracket: Các đội thua ở nhánh thắng có cơ hội cạnh tranh trở lại.
+Lower Bracket Final: Xác định đội thứ hai vào Grand Final.
+Grand Final
+Upper Bracket Winner VS Lower Bracket Winner
+Hình minh họa:
+/
+Nhà vô địch LCS Split 1 giành suất tham dự First Stand
+LCP
+Thể thức thi đấu
+8 đội tham dự.
+Single Round Robin.
+Mỗi đội gặp 7 đội còn lại.
+Mỗi trận sử dụng Bo3.
+Thắng được 1 điểm, thua 0 điểm.
+Xếp hạng
+Thứ hạng
+Kết quả
+
+Hạng 1–6
+Vào Playoffs
+
+Hạng 7–8
+Bị loại
+
+Nếu bằng điểm, lần lượt xét hiệu số ván thắng/thua, thành tích đối đầu và trận tie-break nếu cần.
+Play off (BO5)
+Round 1 – Vòng loại đầu tiên
+Bốn đội hạng 3 đến hạng 6 thi đấu hai trận Bo5.
+Knockout – Round 1
+Match 1Seed 3 VS Seed 6
+Match 2Seed 4 VS Seed 5
+2 đội thắng đi tiếp
+2 đội thua bị loại
+Hai đội thắng tiến vào Round 2 để đối đầu với hai đội hạt giống số 1 và số 2.
+Round 2 – Vòng nhánh thắng
+Bốn đội tham dự:
+Seed 1.
+Seed 2.
+Đội thắng Match 1.
+Đội thắng Match 2.
+Hai đội hạt giống cao nhất bắt đầu tham gia giải đấu từ vòng này
+Seed 1 gặp 1 trong 2 đội thắng có thứ hạng thấp nhất ở vòng bảng, Seed 2 gặp đội còn lại
+Các đội tiếp tục thi đấu Bo5. Đội thua chuyển xuống nhánh thua, đội thắng tiếp tục ở nhánh thắng.
+Lower Bracket – Nhánh thua
+Các đội thất bại ở nhánh thắng vẫn còn cơ hội cạnh tranh chức vô địch.
+Đội thua ở Upper Bracket được chuyển xuống Lower Bracket.
+Các đội tiếp tục thi đấu loại trực tiếp.
+Đội thắng tiếp tục đi tiếp.
+Đội thua chính thức bị loại.
+Chung kết nhánh thắng và nhánh thua
+Upper Bracket Final: Xác định đội đầu tiên vào Grand Final.
+Lower Bracket Final: Xác định đội thứ hai vào Grand Final.
+Grand Final
+Upper Bracket Winner VS Lower Bracket Winner
+Hình minh họa:
+/
+Nhà vô địch LCP Split 1 giành suất đại diện khu vực APAC tham dự First Stand 2026.
+CBLOL
+Thể thức thi đấu
+8 đội tham dự.
+Single Round Robin.
+Mỗi đội gặp 7 đội còn lại.
+Mỗi trận sử dụng Bo3.
+Thắng được 1 điểm, thua 0 điểm.
+Xếp hạng
+Thứ hạng
+Kết quả
+
+Hạng 1–6
+Vào Playoffs
+
+Hạng 7–8
+Bị loại
+
+Nếu bằng điểm, lần lượt xét hiệu số ván thắng/thua, thành tích đối đầu và trận tie-break nếu cần.
+Play off (BO5)
+Vòng 1 – Upper Bracket
+Match 1Seed 3 VS Seed 6
+Match 2Seed 4 VS Seed 5
+Seed 1 và Seed 2 được đặc cách vào vòng tiếp theo.
+Vòng 2 – Upper Bracket
+Seed 1 gặp đội thắng có thứ hạng thấp hơn.
+Seed 2 gặp đội thắng còn lại.
+Lower Bracket
+Các đội thua được chuyển xuống nhánh thua và có cơ hội tiếp tục cạnh tranh.
+Grand Final
+Hai đội xuất sắc nhất tranh chức vô địch bằng Bo5.
+Hình minh họa:
+/
+Nhà vô địch CBLOL Split 1 giành suất tham dự First Stand 2026.
+FIRST STAND
+Các đội tham dự: LCK1, LCK2, LPL1, LPL2, LEC1, LCS1, LCP1, CBLOL1
+Hạt giống:
+Pool 1: LCK1, LCK2, LPL1, LPL2
+Pool 2: LEC1, LCS1, LCP1, CBLOL1
+Group Stage (BO5):
+Nguyên tắc bốc thăm
+Chia 8 đội thành 2 bảng, mỗi bảng 4 đội.
+Mỗi bảng có 2 đội Pool 1 và 2 đội Pool 2.
+Không có hai đội cùng khu vực trong một bảng.
+Các đội được bốc thăm ngẫu nhiên nhưng phải thỏa mãn điều kiện trên.
+Quy tắc bốc thăm Pool 1
+Pool 1 gồm 4 đội:
+LCK 1
+LCK 2
+LPL 1
+LPL 2
+Quy tắc ghép cặp bắt buộc:
+Hai đội Pool 1 trong cùng một bảng phải:
+Khác khu vực (LCK và LPL).
+Khác seed (Seed 1 và Seed 2).
+Các cặp hợp lệ:
+Đội được bốc trước
+Đội thứ hai hợp lệ
+
+LCK 1
+LPL 2
+
+LCK 2
+LPL 1
+
+LPL 1
+LCK 2
+
+LPL 2
+LCK 1
+
+Cách duy nhất LCK 1 – LPL 2 và LCK 2 – LPL 1.
+Quy tắc bốc thăm Pool 2
+Pool 2 gồm:
+LEC 1
+LCS 1
+LCP 1
+CBLOL 1
+Hai đội Pool 2 trong cùng bảng phải khác khu vực. Vì cả 4 đội đều đến từ 4 khu vực khác nhau nên có thể bốc thăm ngẫu nhiên.
+8 đội chia thành 2 bảng, mỗi bảng 4 đội.
+Thi đấu theo thể thức GSL Double Elimination.
+Đội thắng trận đầu đi vào nhánh thắng.
+Đội thua trận đầu xuống nhánh thua.
+Đội thắng nhánh thắng giành vé đầu tiên.
+Đội thắng trận quyết định ở nhánh thua giành vé thứ hai.
+Hai đội cuối cùng mỗi bảng bị loại.
+Hình minh họa:
+/
+Knockout Stage (BO5)
+4 đội thi đấu loại trực tiếp.
+Bán kết: 4 đội thi đấu thành 2 cặp.
+Chung kết: 2 đội thắng bán kết tranh chức vô địch.
+Không có nhánh thua.
+Hình minh họa:
+/
+SPLIT 2 – KHU VỰC
+LCK
+Rounds 1–2: Vòng bảng đầu mùa
+10 đội tham gia.
+Thi đấu vòng tròn hai lượt (Double Round Robin).
+Mỗi đội gặp 9 đối thủ hai lần.
+Tất cả trận đấu Bo3.
+6 đội đứng đầu giành quyền tham dự Play - off
+Sơ đồ Play – off (BO5)
+Round 1
+Hạng 5 vs Hạng 6
+Bo5 – Đội thua bị loại
+Round 2
+Hạng 4 vs Đội thắng Round 1
+Bo5 – Đội thua bị loại
+Round 3 – Tranh tham dự chung kết tổng
+Hạng 1 vs Hạng 2
+Đội thắng: Tham dự MSI và vào chung kết tổng
+Đội thua xuống Round 5
+Round 4
+Hạng 3 vs Đội thắng Round 2
+Bo5 – Đội thua bị loại
+Round 5 – Tranh tham dự chung kết tổng
+Đội thua Round 3 vs Đội thắng Round 4
+Đội thắng: Tham dự MSI và vào chung kết tổng
+Grand Final
+Thắng Round 3 vs Thắng Round 5
+Đội thắng: Vô địch LCK Split 2 và Tham dự MSI với hạt giống số 1
+Đội thua: Á quân LCK Split 2 và Tham dự MSI với hạt giống số 2
+Hình minh họa:
+/
+LPL
+Chia nhóm Ascend và Nirvana
+Việc phân nhóm dựa trên kết quả LPL Split 1:
+Ascend Group
+8 đội vượt qua vòng bảng Split 1 để vào Playoffs.
+Nirvana Group
+6 đội không giành quyền vào Playoffs Split 1.
+Regular Season – Vòng bảng
+Hai nhóm sử dụng số lượt thi đấu khác nhau.
+Ascend Group – 8 đội
+Double Round Robin.
+Mỗi đội gặp 7 đối thủ hai lần.
+Tổng cộng 14 trận Bo3 mỗi đội.
+Top 4 vào thẳng Knockout Stage.
+Hạng 5-8 vào Knights Rivals.
+Nirvana Group – 6 đội
+Single Round Robin.
+Mỗi đội gặp 5 đối thủ một lần.
+Tổng cộng 5 trận Bo3 mỗi đội.
+Top 4 tham gia Knights Rivals.
+Top 5 và 6 bị loại khỏi mùa giải LPL 2026.
+Knights Rivals – Vòng tranh vé Knockout
+Đây là vòng đấu liên nhóm giữa hai bảng.
+8 đội tham dự · 4 đội đi tiếp
+Các đội tham dự:
+Ascend Group: hạng 5, 6, 7, 8.
+Nirvana Group: hạng 1, 2, 3, 4.
+Thể thức:
+4 cặp đấu giữa hai nhóm.
+Thi đấu loại trực tiếp.
+Mỗi trận Bo5.
+4 đội chiến thắng giành quyền vào Knockout Stage.
+Ví dụ sơ đồ:
+Knights Rivals
+Ascend
+Hạng 5 Hạng 6 Hạng 7 Hạng 8
+Nirvana
+Hạng 1 Hạng 2 Hạng 3 Hạng 4
+4 trận liên nhóm (BO5)
+Match 1
+Ascend 5 vs Nirvana 4
+Match 2
+Ascend 6 vs Nirvana 3
+Match 3
+Ascend 7 vs Nirvana  2
+Match 4
+Ascend 8 vs Nirvana 1
+Hình minh họa:
+/
+Knockout Stage – Vòng Playoffs (BO5)
+8 đội
+Double Elimination
+Gồm:
+4 đội đứng đầu Ascend Group.
+4 đội chiến thắng Knights Rivals.
+Quy tắc ghép cặp mới
+Hạt giống Ascend
+Đối thủ Knights Rivals
+
+Ascend hạng 1
+Đội có thứ hạng thấp nhất
+
+Ascend hạng 2
+Đội có thứ hạng thấp thứ 2
+
+Ascend hạng 3
+Đội có thứ hạng thấp thứ 3
+
+Ascend hạng 4
+Đội có thứ hạng cao nhất
+
+Hình minh họa:
+/
+Vô địch: Là hạt giống số 1 tham dự MSI 
+Á quân: Là hạt giống số 2 tham dự MSI 
+LEC
+Thể thức thi đấu
+10 đội tham dự.
+Single Round Robin.
+Mỗi đội gặp 9 đội còn lại.
+Mỗi trận sử dụng Bo3.
+Thắng được 1 điểm, thua 0 điểm.
+Xếp hạng
+Thứ hạng
+Kết quả
+
+Hạng 1–6
+Vào Playoffs
+
+Hạng 7–10
+Bị loại
+
+Nếu bằng điểm, lần lượt xét hiệu số ván thắng/thua, thành tích đối đầu và trận tie-break nếu cần.
+Play off (BO5)
+Upper Bracket Round 1
+Match 1
+Seed 1 VS Seed 4
+Match 2
+Seed 2 VS Seed 3
+Đội thắng tiến vào vòng tiếp theo của nhánh thắng. Đội thua rơi xuống nhánh thua.
+Lower Bracket – Vòng đầu
+Hai đội Seed 5 và Seed 6 bắt đầu ở nhánh thua:
+Seed 5 tham gia Lower Bracket Match 4.
+Seed 6 tham gia Lower Bracket Match 5.
+Hai đội phải thắng các trận loại trực tiếp để tiếp tục giải đấu.
+Đội thất bại bị loại khỏi Playoffs.
+Điểm khác biệt: hai đội này không có cơ hội rơi xuống nhánh thấp hơn nữa. Vì đã bắt đầu ở Lower Bracket, một trận thua đồng nghĩa với bị loại.
+Các vòng tiếp theo
+Các đội tiếp tục thi đấu theo cấu trúc:
+Upper Bracket Final: Xác định đội vào thẳng Grand Final.
+Lower Bracket: Các đội thua ở nhánh thắng có cơ hội cạnh tranh trở lại.
+Lower Bracket Final: Xác định đội thứ hai vào Grand Final.
+Grand Final
+Upper Bracket Winner VS Lower Bracket Winner
+Hình minh họa:
+/
+Đội vô địch LEC Split 2 tham dự MSI
+LCS
+Thể thức thi đấu
+8 đội tham dự.
+Single Round Robin.
+Mỗi đội gặp 7 đội còn lại.
+Mỗi trận sử dụng Bo3.
+Thắng được 1 điểm, thua 0 điểm.
+Xếp hạng
+Thứ hạng
+Kết quả
+
+Hạng 1–6
+Vào Playoffs
+
+Hạng 7–8
+Bị loại
+
+Nếu bằng điểm, lần lượt xét hiệu số ván thắng/thua, thành tích đối đầu và trận tie-break nếu cần.
+Play off (BO5): Giống LCS Split 1
+Đội vô địch LCS Split 2 tham dự MSI
+LCP
+Thể thức thi đấu
+8 đội tham dự.
+Single Round Robin.
+Mỗi đội gặp 7 đội còn lại.
+Mỗi trận sử dụng Bo3.
+Thắng được 1 điểm, thua 0 điểm.
+Xếp hạng
+Thứ hạng
+Kết quả
+
+Hạng 1–6
+Vào Playoffs
+
+Hạng 7–8
+Bị loại
+
+Nếu bằng điểm, lần lượt xét hiệu số ván thắng/thua, thành tích đối đầu và trận tie-break nếu cần.
+Play off (BO5): Giống LCP Split 1
+Đội vô địch LCP Split 2 tham dự MSI
+CBLOL
+Thể thức thi đấu
+8 đội tham dự.
+Single Round Robin.
+Mỗi đội gặp 7 đội còn lại.
+Mỗi trận sử dụng Bo3.
+Thắng được 1 điểm, thua 0 điểm.
+Xếp hạng
+Thứ hạng
+Kết quả
+
+Hạng 1–6
+Vào Playoffs
+
+Hạng 7–8
+Bị loại
+
+Nếu bằng điểm, lần lượt xét hiệu số ván thắng/thua, thành tích đối đầu và trận tie-break nếu cần.
+Play off (BO5): Giống CBLOL Split 1
+Đội vô địch CBLOL Split 2 tham dự MSI
+MSI
+Các đội tham dự: LCK1, LCK2, LPL1, LPL2, LEC1, LCS1, LCP1, CBLOL1
+Hạt giống:
+Pool 1: LCK1, LCK2, LPL1, LPL2
+Pool 2: LEC1, LCS1, LCP1, CBLOL1
+Knockout Stage (BO5):
+Quy định bốc thăm Knockout Stage – MSI
+Tám đội tuyển tham dự Knockout Stage được chia thành hai nhóm hạt giống (Pool 1 và Pool 2), mỗi nhóm gồm bốn đội.
+Các đội thuộc Pool 1 chỉ được ghép cặp với các đội thuộc Pool 2.
+Mỗi đội chỉ được đối đầu với một đội thuộc nhóm còn lại trong vòng đấu đầu tiên của Upper Bracket.
+Các đội tuyển thuộc cùng một khu vực nhưng có thứ hạng hạt giống khác nhau phải được phân bổ vào hai nửa nhánh đối diện, nhằm bảo đảm khả năng đối đầu chéo giữa các đội có thứ hạng hạt giống tương ứng ở các vòng tiếp theo. (VD: LCK1 – LPL2 và LCK2 – LPL1)
+Mỗi nửa nhánh Upper Bracket gồm hai đội thuộc Pool 1 và hai đội thuộc Pool 2.
+Việc ghép cặp và phân bổ vị trí được thực hiện ngẫu nhiên nhưng phải đảm bảo tất cả điều kiện hợp lệ.
+Sau khi hoàn tất bốc thăm, kết quả được xác nhận và khóa để tiến hành thi đấu.
+Các trận đấu tại Knockout Stage được tổ chức theo thể thức Double Elimination, bao gồm Upper Bracket và Lower Bracket. Đội tuyển thất bại ở Upper Bracket sẽ chuyển xuống Lower Bracket, trong khi đội thất bại tại Lower Bracket sẽ bị loại khỏi giải đấu. Đội thắng chung kết tổng vô địch MSI
+Hình minh họa:
+/
+EWC
+Giải Esports World Cup (EWC) 2026 diễn ra sau MSI 2026 và trước Split 3. Các đội tham dự chỉ được xác định dựa trên thành tích Split 2 Play-off; Championship Points không được dùng để xác định đội tham dự EWC và EWC cũng không cộng Championship Points.
+Các đội tham dự (16 đội):
+Đội vô địch MSI 2026.
+LCK: LCK1, LCK2, LCK3.
+LPL: LPL1, LPL2, LPL3.
+LCP: LCP1, LCP2, LCP3.
+LEC: LEC1, LEC2.
+LCS: LCS1, LCS2.
+CBLOL: CBLOL1, CBLOL2.
+Nếu khu vực nào có đội vô địch MSI thì đội đó tham dự với tư cách MSI 2026, không còn là hạt giống của khu vực đó; các hạt giống của khu vực lấy từ các đội xếp hạng kế tiếp ở Split 2, nên vẫn đủ 16 đội.
+Ví dụ: T1 vô địch MSI 2026 với tư cách LCK1 thì T1 tham dự EWC với tư cách MSI 2026; GEN (LCK2 ở MSI) trở thành LCK1 tại EWC, các đội khác của LCK dịch lên.
+Xếp pool:
+Pool 1: MSI 2026, LCK1, LPL1, LCP1
+Pool 2: LCK2, LPL2, LEC1, LCS1
+Pool 3: LCK3, LPL3, LEC2, LCP2
+Pool 4: LCS2, LCP3, CBLOL1, CBLOL2
+Group Stage – Vòng bảng (BO3):
+Áp dụng thể thức GSL với 4 bảng đấu, mỗi bảng 4 đội.
+Thi đấu theo thể thức nhánh thắng – nhánh thua (Double Elimination); tất cả các trận Bo3.
+Vòng 1: mỗi bảng có hai trận.
+Vòng 2: trận giữa hai đội thắng ở vòng 1 (nhánh thắng) và trận giữa hai đội thua ở vòng 1 (nhánh thua).
+Trận quyết định: đội thua ở trận nhánh thắng gặp đội thắng ở trận nhánh thua.
+Đội thắng trận nhánh thắng ở vòng 2 và đội thắng trận quyết định giành quyền vào Playoffs (2 đội mỗi bảng).
+Quy tắc bốc thăm vòng bảng:
+Mỗi bảng có 4 đội, mỗi pool 1 đội.
+Vòng 1 của mỗi bảng: Pool 1 gặp Pool 4, Pool 2 gặp Pool 3.
+Hai đội cùng khu vực không được chung bảng.
+Hình minh họa:
+/
+Playoffs (BO5):
+Áp dụng thể thức loại trực tiếp (Single Elimination).
+Tất cả các trận đấu Bo5.
+Nhóm 1: 1A, 1B, 1C, 1D (đội nhất bảng). Nhóm 2: 2A, 2B, 2C, 2D (đội nhì bảng).
+Ghép cặp: bốc thăm sao cho Nhóm 1 gặp Nhóm 2.
+SPLIT 3 – KHU VỰC
+LCK
+Regular Season – Vòng bảng
+10 đội được chia thành hai nhóm:
+Nhóm
+Đội tham dự
+
+Legend Group
+Top 5 Split 2
+
+Rise Group
+Top 5 đội còn lại
+
+Các đội thi đấu vòng tròn 3 lượt trong từng nhóm theo thông tin thể thức trên trang LCK chính thức.
+Thành tích Split 2 được sử dụng làm căn cứ phân nhóm.
+Top 4 Legend Group vào thẳng Playoffs.
+Hạng 5 Legend Group và hạng 1–3 Rise Group vào Play-In.
+Play-In
+4 đội – 2 suất Playoffs
+Vòng
+Trận đấu
+Kết quả
+
+Round 1
+Legend 1 vs Rise 1
+Thắng vào Playoffs
+
+Round 1
+Rise 2 vs Rise 3
+Thua bị loại
+
+Round 2
+Đội thua trận 1 vs Đội thắng trận 2
+Thắng vào Playoffs
+
+Hình minh họa:
+/
+Playoffs
+6 đội – Double Elimination
+4 đội đứng đầu Legend Group.
+2 đội vượt qua Play-In.
+Thi đấu nhánh thắng và nhánh thua.
+Tất cả các trận Playoffs Bo5.
+Hạng 1 và 2 Split 3 giành suất Worlds (AQ); hai suất còn lại xét theo Championship Points (xem bảng bên dưới).
+Round 1: Legend 3 vs 1 đội thắng play-in có thứ hạng thấp nhất | Legend 4 vs 1 đội còn lại
+Round 2: Legend 1 vs 1 đội thắng Round 1 có thứ hạng thấp nhất | Legend 2 vs 1 đội còn lại
+Hình minh họa:
+/
+Suất tham dự Worlds 2026
+Thành tích
+Quyền lợi
+
+Vô địch Split 3
+Worlds – Seed 1 (AQ)
+
+Á quân Split 3
+Worlds – Seed 2 (AQ)
+
+Đội có Championship Points cao nhất, không tính nhà vô địch và á quân Split 3
+Worlds – Seed 3
+
+Đội có Championship Points cao thứ 2, không tính nhà vô địch và á quân Split 3
+Worlds – Seed 4
+
+Championship Point được tính như sau:
+Point Distribution
+
+Place
+Split 1
+Split 2
+Split 3
+
+1
+80
+110
+300 (AQ)
+
+2
+50
+80
+110 (AQ)
+
+3
+40
+50
+80
+
+4
+20
+30
+50
+
+5-6
+10
+15
+30
+
+7-10
+0
+0
+0
+
+Championship Point được cộng dồn qua Split 1, 2, 3. Nếu bằng điểm, xét thứ hạng Split 3 để xác định Seed 3 và Seed 4. AQ (Automatic Qualification) là suất Worlds tự động theo thứ hạng Split 3.
+
+LPL
+Regular Season – Vòng bảng
+Các đội được phân nhóm dựa trên kết quả LPL Split 2:
+Nhóm
+Số đội
+Điều kiện
+
+Ascend Group
+8
+Top 8 Split 2
+
+Nirvana Group
+4
+4 đội còn lại
+
+Thể thức thi đấu:
+Double Round Robin trong từng nhóm.
+Mỗi đội gặp các đối thủ cùng nhóm 2 lần.
+Tất cả trận đấu Bo3.
+Knights' Rivals – Vòng tranh suất Playoffs (BO5)
+4 đội – 2 suất đi tiếp
+Thành phần tham dự:
+Hạng 7–8 Group Ascend.
+Hạng 1–2 Group Nirvana.
+Thể thức:
+Double Elimination.
+Tất cả trận đấu Bo5.
+Hai đội chiến thắng giành quyền tham dự Playoffs.
+Hai đội thua bị loại khỏi cuộc đua vô địch Split 3.
+Match 1: Ascend 7 vs Nirvana 2
+Match 2: Ascend 8 vs Nirvana 1
+/
+Knockout Stage (BO5)
+Top 2 Ascend được đặc cách vào bán kết nhánh thắng.
+Bốn đội tiếp theo bắt đầu từ tứ kết nhánh thắng.
+Hai đội thắng Knights' Rivals bắt đầu ở vòng 1 nhánh thua.
+Tất cả trận đấu Bo5, Fearless Draft.
+Đội vô địch giành suất Worlds đầu tiên của LPL với tư cách seed 1.
+Hình minh họa:
+/
+Vòng loại khu vực - Regional Finals (BO5)
+Suất
+Điều kiện
+
+Seed 1
+Vô địch LPL Split 3
+
+Seed 2
+Đội có Championship Points cao nhất, không tính nhà vô địch Split 3
+
+Seed 3
+Vô địch Regional Finals
+
+Seed 4
+Á quân Regional Finals
+
+Championship Point được tính như sau:
+Point Distribution
+
+Place
+Split 1
+Split 2
+Split 3
+
+1
+80
+110
+300 (AQ)
+
+2
+50
+80
+110
+
+3
+40
+50
+80
+
+4
+20
+30
+50
+
+5-6
+10
+15
+30
+
+7-8
+5
+10
+15
+
+9-12
+0
+0
+
+13-14
+
+N/A
+
+Regional Finals (thứ hạng dựa trên tổng Point)
+Round 1:
+Top 3 vs Top4 (thắng đi seed 3 Worlds)
+Round 2:
+Top 5 vs Top 6 (thắng vào Final Round)
+Final Round:
+Thua Round 1 vs Thắng Round 2 (thắng đi seed 4 Worlds)
+Hình minh họa:
+/
+LEC
+Regular Season – Vòng bảng
+10 đội thi đấu vòng tròn một lượt.
+Mỗi đội gặp 9 đối thủ còn lại.
+Tất cả trận đấu Bo3.
+Sử dụng Fearless Draft.
+Top 6 đội giành quyền vào Playoffs.
+Top 4 có lợi thế vị trí nhánh thắng; hạng 5–6 bắt đầu ở nhánh thua.
+Play-off (BO5): Giống LEC Split 2
+LEC có 3 suất Worlds:
+Thành tích
+Quyền lợi
+
+Vô địch Split 3
+Worlds – Seed 1 (AQ)
+
+Á quân Split 3
+Worlds – Seed 2 (AQ)
+
+Đội có Championship Points cao nhất (không tính vô địch và á quân Split 3)
+Worlds – Seed 3
+
+Championship Point được tính như sau:
+Point Distribution
+
+Place
+Split 1
+Split 2
+Split 3
+
+1
+80
+110
+300 (AQ)
+
+2
+50
+80
+110 (AQ)
+
+3
+40
+50
+80
+
+4
+20
+30
+50
+
+5-6
+10
+15
+30
+
+7-8
+5
+0
+0
+
+9-10
+0
+0
+0
+
+Championship Point được cộng dồn qua Split 1, 2, 3. Nếu bằng điểm, xét thứ hạng Split 3 để xác định Seed 3. AQ (Automatic Qualification) là suất Worlds tự động theo thứ hạng Split 3.
+
+LCS
+Thể thức thi đấu
+8 đội tham dự.
+Single Round Robin.
+Mỗi đội gặp 7 đội còn lại.
+Mỗi trận sử dụng Bo3.
+Thắng được 1 điểm, thua 0 điểm.
+Xếp hạng
+Thứ hạng
+Kết quả
+
+Hạng 1–6
+Vào Playoffs
+
+Hạng 7–8
+Bị loại
+
+Nếu bằng điểm, lần lượt xét hiệu số ván thắng/thua, thành tích đối đầu và trận tie-break nếu cần.
+Play off (BO5)
+Vòng 1 – Upper Bracket
+Match 1Seed 3 VS Seed 6
+Match 2Seed 4 VS Seed 5
+Seed 1 và Seed 2 được đặc cách vào vòng tiếp theo.
+Vòng 2 – Upper Bracket
+Seed 1 gặp đội thắng có thứ hạng thấp hơn.
+Seed 2 gặp đội thắng còn lại.
+Lower Bracket
+Các đội thua được chuyển xuống nhánh thua và có cơ hội tiếp tục cạnh tranh.
+Grand Final
+Hai đội xuất sắc nhất tranh chức vô địch bằng Bo5.
+Hình minh họa:
+/
+LCS có 3 suất Worlds:
+Thành tích
+Quyền lợi
+
+Vô địch Split 3
+Worlds – Seed 1 (AQ)
+
+Á quân Split 3
+Worlds – Seed 2 (AQ)
+
+Đội có Championship Points cao nhất (không tính vô địch và á quân Split 3)
+Worlds – Seed 3
+
+Championship Point được tính như sau:
+Point Distribution
+
+Place
+Split 1
+Split 2
+Split 3
+
+1
+80
+110
+300 (AQ)
+
+2
+50
+80
+110 (AQ)
+
+3
+40
+50
+80
+
+4
+20
+30
+50
+
+5-6
+10
+15
+30
+
+7-8
+0
+0
+0
+
+Championship Point được cộng dồn qua Split 1, 2, 3. Nếu bằng điểm, xét thứ hạng Split 3 để xác định Seed 3. AQ (Automatic Qualification) là suất Worlds tự động theo thứ hạng Split 3.
+
+LCP
+Thể thức thi đấu
+8 đội tham dự.
+Single Round Robin.
+Mỗi đội gặp 7 đội còn lại.
+Mỗi trận sử dụng Bo3.
+Thắng được 1 điểm, thua 0 điểm.
+Xếp hạng
+Thứ hạng
+Kết quả
+
+Hạng 1–6
+Vào Playoffs
+
+Hạng 7–8
+Bị loại
+
+Nếu bằng điểm, lần lượt xét hiệu số ván thắng/thua, thành tích đối đầu và trận tie-break nếu cần.
+Play off (BO5)
+Match 1Seed 3 VS Seed 6
+Match 2Seed 4 VS Seed 5
+Seed 1 và Seed 2 được đặc cách vào vòng tiếp theo.
+Vòng 2 – Upper Bracket
+Seed 1 gặp đội thắng có thứ hạng thấp hơn.
+Seed 2 gặp đội thắng còn lại.
+Lower Bracket
+Các đội thua được chuyển xuống nhánh thua và có cơ hội tiếp tục cạnh tranh.
+Grand Final
+Hai đội xuất sắc nhất tranh chức vô địch bằng Bo5.
+Hình minh họa:
+/
+LCP có 3 suất Worlds:
+Thành tích
+Quyền lợi
+
+Vô địch Split 3
+Worlds
+
+Á quân Split 3
+Worlds
+
+Championship Point cao nhất
+Worlds
+
+Championship Point được tính như sau:
+
+
+Point Distribution
+
+Place
+Split 1
+Split 1 Playoffs
+Split 2
+Split 2 Playoffs
+Split 3
+Split 3 Playoffs
+
+1
+7 + Game Point
+20
+7 + Game Point x 2
+20
+7 + Game Point x 3
+300(AQ)
+
+2
+6 + Game Point
+15
+6 + Game Point x 2
+15
+6 + Game Point x 3
+150(AQ)
+
+3
+5 + Game Point
+10
+5 + Game Point x 2
+10
+5 + Game Point x 3
+50
+
+4
+4 + Game Point
+5
+4 + Game Point x 2
+5
+4 + Game Point x 3
+40
+
+5
+3 + Game Point
+0
+3 + Game Point x 2
+0
+3 + Game Point x 3
+30
+
+6
+2 + Game Point
+0
+2 + Game Point x 2
+0
+2 + Game Point x 3
+15
+
+7
+1 + Game Point
+0
+1 + Game Point x 2
+0
+1 + Game Point x 3
+0
+
+8
+0 + Game Point
+0
+0 + Game Point x 2
+0
+0 + Game Point x 3
+0
+
+
+CBLOL
+Thể thức thi đấu
+8 đội tham dự.
+Single Round Robin.
+Mỗi đội gặp 7 đội còn lại.
+Mỗi trận sử dụng Bo3.
+Thắng được 1 điểm, thua 0 điểm.
+Xếp hạng
+Thứ hạng
+Kết quả
+
+Hạng 1–6
+Vào Playoffs
+
+Hạng 7–8
+Bị loại
+
+Nếu bằng điểm, lần lượt xét hiệu số ván thắng/thua, thành tích đối đầu và trận tie-break nếu cần.
+Play off (BO5)
+Match 1Seed 3 VS Seed 6
+Match 2Seed 4 VS Seed 5
+Seed 1 và Seed 2 được đặc cách vào vòng tiếp theo.
+Vòng 2 – Upper Bracket
+Seed 1 gặp đội thắng có thứ hạng thấp hơn.
+Seed 2 gặp đội thắng còn lại.
+Lower Bracket
+Các đội thua được chuyển xuống nhánh thua và có cơ hội tiếp tục cạnh tranh.
+Grand Final
+Hai đội xuất sắc nhất tranh chức vô địch bằng Bo5.
+Hình minh họa:
+/
+CBLOL có 2 suất Worlds:
+Thành tích
+Quyền lợi
+
+Vô địch Split 3
+Worlds – Seed 1 (AQ)
+
+Đội có Championship Points cao nhất (không tính nhà vô địch Split 3)
+Worlds – Seed 2
+
+Championship Point được tính như sau:
+Point Distribution
+
+Place
+Split 1
+Split 2
+Split 3
+
+1
+80
+110
+300 (AQ)
+
+2
+50
+80
+110
+
+3
+40
+50
+80
+
+4
+20
+30
+50
+
+5-6
+10
+15
+30
+
+7-8
+0
+0
+0
+
+Championship Point được cộng dồn qua Split 1, 2, 3. Nếu bằng điểm, xét thứ hạng Split 3 để xác định Seed 2. AQ (Automatic Qualification) là suất Worlds tự động theo thứ hạng Split 3.
+
+WORLDS
+Play-in:
+Các đội: LEC3, LCS3, LCP3, CBLOL2
+Cách thi đấu:
+Bốn đội được bốc thăm ngẫu nhiên thành hai cặp.
+Đội thắng nhánh trên tiến vào trận quyết định suất đi tiếp.
+Đội thua nhánh trên xuống nhánh dưới.
+Đội thua nhánh dưới bị loại.
+Đội thắng trận quyết định cuối cùng giành vé vào Swiss Stage.
+Hình minh họa:
+/
+Swiss Stage:
+Các đội:
+Đội thắng Play-in
+LCK1, LCK2, LCK3, LCK4, LPL1, LPL2, LPL3, LPL4, LEC1, LEC2, LCS1, LCS2, LCP1, LCP2, CBLOL1
+Phân chia hạt giống:
+Pool 1: LCK1, LPL1, LEC1, LCP1
+Pool 2: LCK2, LPL2, LCS1, CBLOL1
+Pool 3: LCK3, LPL3, LEC2, LCP2
+Pool 4: LCK4, LPL4, LCS2, Thắng Play-in
+Quy tắc trận đấu:
+Vòng 1: Bo1.
+Các trận quyết định đi tiếp hoặc bị loại: Bo3.
+Những trận còn lại: Bo1.
+Đội có cùng thành tích đối đầu nhau.
+Không gặp lại đối thủ đã thi đấu trước đó.
+Tại vòng 1, các đội cùng khu vực không được gặp nhau.
+Quy tắc ghép cặp:
+Pool 1 gặp Pool 4.
+Pool 2 gặp Pool 3.
+Hình minh họa:
+/
+Knockout-Stage (BO5):
+Quy tắc bốc thăm Quarterfinals:
+Hai đội có thành tích 3-0 được ghép ngẫu nhiên với hai đội có thành tích 3-2.
+Bốn đội còn lại được bốc thăm thành hai cặp.
+Hai cặp 3-0 gặp 3-2 nằm ở hai nhánh khác nhau của bracket.
+Đội chiến thắng Grand Final trở thành nhà vô địch thế giới.
+Hình minh họa:
+/
+DCGI
+Giải Demacia Cup Global Invitational (DCGI) 2026 tồn tại song song Worlds 2026. DCGI chạy độc lập với Worlds, chỉ phụ thuộc kết quả Split 3 và Championship Points.
+Số lượng đội tham dự:
+Tổng cộng 12 đội.
+LPL: Hạt giống số 5, 6 và 7.
+LCK: Hạt giống số 5, 6 và 7.
+LCS: Hạt giống số 4 và 5.
+LEC: Hạt giống số 4 và 5.
+LCP: Hạt giống số 4.
+CBLOL: Hạt giống số 3.
+Hạt giống xếp theo Championship Points, chỉ tính các đội chưa vào Worlds. Nếu bằng điểm, xét thành tích Split 3.
+Swiss Stage:
+Quy tắc trận đấu:
+Swiss gồm 4 vòng đấu.
+Vòng 1: Bo1.
+Vòng 2, 3 và 4: Bo3.
+Đội đạt 2 trận thắng giành quyền vào Knockout Stage.
+Quy tắc ghép cặp:
+Vòng 1: ghép cặp ngẫu nhiên, hai đội cùng khu vực không được gặp nhau.
+Các vòng sau: không gặp lại đối thủ đã thi đấu trước đó.
+Vòng 3 – ba đội có thành tích 0-2:
+Thi đấu vòng tròn một lượt (Single Round Robin), các trận Bo3.
+Nếu cả ba đội cùng thắng 1 thua 1: xét hiệu số ván thắng/thua; nếu vẫn bằng nhau thì đánh tie-break: bốc thăm thứ tự, đội thứ nhất gặp đội thứ hai, đội thắng gặp đội thứ ba (đấu loại, Bo3), đội thắng cuối cùng vào vòng 4.
+Đội có thành tích tốt nhất giành quyền vào vòng 4 (được tính 1 trận thắng, vào vòng 4 với thành tích 1-2).
+Hai đội còn lại bị loại.
+Knockout Stage (BO5):
+Quy tắc:
+8 đội vượt qua Swiss Stage tham gia.
+Thi đấu nhánh loại trực tiếp (Single Elimination).
+Tất cả các trận đấu Bo5.
+Bốc thăm: các đội 2-0 ưu tiên gặp các đội 2-2, các đội còn lại ghép cặp ngẫu nhiên.
+
+
+
+
+
+PHẦN II. KẾ HOẠCH XÂY DỰNG HỆ THỐNG MÔ PHỎNG MÙA GIẢI LMHT 2026 (PHẦN ĐÃ TRIỂN KHAI)
+Công nghệ: Laravel (PHP 8.3) chạy trên Laragon. Căn cứ nghiệp vụ: Phần I của tài liệu này (thể thức mùa giải LMHT 2026).
+1. Tổng quan và mục tiêu
+Xây dựng một ứng dụng web mô phỏng toàn bộ mùa giải Liên Minh Huyền Thoại 2026 theo đúng thể thức đã mô tả ở Phần I. Hệ thống tự chạy (hoặc chạy từng bước) toàn bộ hành trình:
+Lock-in 2026 → Split 1 (khu vực) → First Stand → Split 2 (khu vực) → MSI → EWC → Split 3 (khu vực) → Worlds và DCGI (chạy song song, độc lập)
+Mục tiêu chính:
+Mô phỏng kết quả từng trận (Bo1, Bo3, Bo5) dựa trên điểm sức mạnh (rating) của mỗi đội.
+Dựng đúng các thể thức: vòng tròn (Round Robin), Double Elimination, Knockout, Play-In, Swiss, bốc thăm chia bảng có ràng buộc, điểm Championship Points.
+Tự động chuyển suất giữa các giải (ví dụ vô địch LCK Split 1 → First Stand, vô địch và á quân LCK Split 3 → Worlds).
+Xem được bảng xếp hạng, nhánh đấu (bracket), lịch sử trận và nhà vô địch từng giải.
+Cho phép chạy lại nhiều lần (Monte Carlo) để thống kê xác suất vô địch của từng đội.
+Vẽ bracket bằng SVG (bấm vào trận để xem tỷ số), có công cụ so sánh hai đội và thống kê tích lũy qua nhiều lần chạy.
+Quản lý tuyển thủ trên web (hiển thị, thêm, sửa, xóa), lưu trong database và không ảnh hưởng rating.
+Tài khoản người dùng: đăng nhập, đăng ký; chỉ tài khoản có vai trò admin mới được tạo/xóa mô phỏng, chạy từng bước, sửa rating và chạy Monte Carlo.
+2. Phạm vi nghiệp vụ lấy từ Phần I
+2.1. Dữ liệu đầu vào
+Phần I liệt kê 6 khu vực với tổng cộng 58 đội chính thức, mỗi khu vực và mỗi đội đều có một điểm số (rating), ví dụ LPL 1431 với BLG 1611, LCK 1394 với GEN 1610. Điểm số này là đầu vào cho bộ máy mô phỏng.
+Ngoài ra hệ thống bổ sung 6 đội khách mời (is_guest = 1, ví dụ Los Ratones) chỉ tham dự Lock-in 2026, nâng tổng số đội trong database lên 64. Các đội khách mời không xuất hiện ở bất kỳ giải nào khác và không nhận Championship Points.
+Khu vực
+Số đội chính
+Split 1
+Playoffs Split 1
+Suất quốc tế
+
+LCK
+10
+Round Robin 1 lượt, Bo3
+Top 6, Double Elim (de_6_bye) Bo5
+2 suất First Stand
+
+LPL
+14
+Round Robin 1 lượt, Bo3
+Top 8, Double Elim (de_8_standard) Bo5
+2 suất First Stand
+
+LEC
+10
+Round Robin 1 lượt, Bo3
+Top 8, Double Elim (de_8_standard) Bo5
+1 suất First Stand
+
+LCS
+8
+Round Robin 1 lượt, Bo3
+Top 6, Double Elim (de_6_lb_start) Bo5
+1 suất First Stand
+
+LCP
+8
+Round Robin 1 lượt, Bo3
+Top 6, Double Elim (de_6_lcp) Bo5
+1 suất First Stand
+
+CBLOL
+8
+Round Robin 1 lượt, Bo3
+Top 6, Double Elim (de_6_bye) Bo5
+1 suất First Stand
+
+
+2.2. Các giải và thể thức đã cài đặt
+Giải
+Mã (tournament)
+Thể thức chính
+Ghi chú
+
+Lock-in 2026
+LI
+Single Elimination 64 đội, 6 vòng (R64/R32/R16 Bo3, Tứ kết/Bán kết/Chung kết Bo5), 63 trận
+Giải mở đầu mùa; bốc thăm ngẫu nhiên toàn bộ 64 đội, không ràng buộc khu vực; không cấp suất quốc tế, không tính Championship Points, không đổi rating
+
+Split 1 (6 khu vực)
+SPLIT1
+Round Robin 1 lượt Bo3 → Playoffs Double Elim 6 hoặc 8 đội Bo5
+Điểm: thắng 1, thua 0; tie-break theo hiệu số ván, đối đầu; 6 biến thể bracket: de_6_bye (LCK, CBLOL), de_8_standard (LPL, LEC), de_6_lb_start (LCS), de_6_lcp (LCP)
+
+First Stand
+FIRST_STAND
+8 đội chia 2 bảng GSL Bo5 → Knockout 4 đội Single Elimination Bo5
+Pool 1: LCK1, LCK2, LPL1, LPL2. Pool 2: LEC1, LCS1, LCP1, CBLOL1. Bốc thăm có ràng buộc: hai đội Pool 1 cùng bảng khác khu vực và khác seed (LCK1–LPL2, LCK2–LPL1); chung kết chéo A1–B2, B1–A2
+
+Split 2 (6 khu vực)
+SPLIT2
+LCK: vòng bảng 2 lượt → Playoffs 6 đội theo sơ đồ Round 1–5 + Grand Final. LPL: Ascend (2 lượt) / Nirvana (1 lượt) → Knights Rivals 4 trận liên nhóm → Knockout 8 đội Double Elim. LEC, LCS: giống Split 1 (de_6_lb_start). LCP: de_6_lcp. CBLOL: de_6_bye
+Vô địch mỗi khu vực đi MSI (LCK và LPL đi 2 suất). LPL xếp hạng chung cuộc 1–14 dùng cho Championship Points và chia nhóm Split 3 (Top 8 → Ascend, 9–12 → Nirvana, 13–14 bị loại)
+
+MSI
+MSI
+8 đội, Double Elimination Bo5 (de_8_standard)
+Bốc thăm 2 nửa nhánh: nửa 1 gồm Seed 1, 8, 4, 5; nửa 2 gồm Seed 2, 7, 3, 6; cùng khu vực khác seed ở hai nửa nhánh
+
+EWC
+EWC
+16 đội: vòng bảng GSL 4 bảng Bo3 → Playoffs Single Elimination Bo5
+Diễn ra sau MSI và trước Split 3. 16 đội = vô địch MSI + hạt giống theo thứ hạng Split 2 Play-off (LCK 3, LPL 3, LCP 3, LEC 2, LCS 2, CBLOL 2); đội vô địch MSI không còn là hạt giống khu vực, các hạt giống dịch lên. Xếp 4 pool (Pool 1: MSI 2026, LCK1, LPL1, LCP1; Pool 2: LCK2, LPL2, LEC1, LCS1; Pool 3: LCK3, LPL3, LEC2, LCP2; Pool 4: LCS2, LCP3, CBLOL1, CBLOL2), mỗi bảng 1 đội mỗi pool, cùng khu vực không chung bảng; vòng 1 mỗi bảng ghép Pool 1–Pool 4 và Pool 2–Pool 3. Playoffs: bốc thăm 4 đội nhất bảng gặp 4 đội nhì bảng. Không dùng và không ảnh hưởng Championship Points
+
+Split 3 (6 khu vực)
+SPLIT3
+LCK: nhóm Legend/Rise (mỗi nhóm vòng tròn 3 lượt), Play-In 4 đội (Legend 5, Rise 1–3) chọn 2 suất, Playoffs 6 đội de_6_bye. LPL: Ascend (2 lượt) / Nirvana (2 lượt) → Knights' Rivals 4 đội Double Elim chọn 2 → Knockout 8 đội (de_8_lpl_split3) → Regional Finals (Top 3–6 theo CP). LEC, LCS, LCP: vòng bảng 1 lượt → Playoffs 6 đội; CBLOL: vòng bảng 1 lượt → Playoffs de_6_bye
+Phân suất Worlds khác nhau theo khu vực (xem mục Suất Worlds); Championship Points cộng dồn 3 split
+
+Worlds
+WORLDS
+Play-In 4 đội (LEC3, LCS3, LCP3, CBLOL2) Double Elim chọn 1 → Swiss 16 đội → Knockout 8 đội Bo5
+Swiss chia Pool 1–4 (Pool 1: LCK1, LPL1, LEC1, LCS1; Pool 2: LCK2, LPL2, LCP1, CBLOL1; Pool 3: LCK3, LPL3, LEC2, LCS2; Pool 4: LCK4, LPL4, LCP2, thắng Play-In); vòng 1 ghép Pool 1–4 và Pool 2–3, Bo1 không cùng khu vực; các trận quyết định đi tiếp hoặc bị loại Bo3, còn lại Bo1; không gặp lại đối thủ; Knockout: 2 đội 3-0 ghép với 2 đội 3-2 ở hai nửa nhánh khác nhau, 4 đội còn lại ghép 2 cặp
+
+DCGI
+DCGI
+12 đội: Swiss 4 vòng (vòng 1 Bo1 khác khu vực, vòng 2–4 Bo3, thắng 2 trận đi tiếp; vòng 3 nhóm 0-2 đấu vòng tròn 3 đội Bo3 có tie-break hiệu số/bốc thăm + Bo3) → Knockout 8 đội Single Elimination Bo5
+Chạy song song với Worlds, độc lập với Worlds. Hạt giống: LPL 3, LCK 3, LCS 2, LEC 2, LCP 1, CBLOL 1 (đội chưa vào Worlds có tổng Championship Points cao nhất; bằng điểm xét thành tích Split 3). Knockout: các đội 2-0 ưu tiên gặp các đội 2-2, đội còn lại ghép ngẫu nhiên
+
+
+3. Công nghệ và môi trường Laragon
+Thành phần
+Lựa chọn
+Lý do
+
+Môi trường
+Laragon (Apache, PHP 8.3, MySQL)
+Cài một lần, tự tạo virtual host dạng ten-du-an.test
+
+Ngôn ngữ / framework
+PHP 8.3 trở lên, Laravel bản ổn định mới nhất
+Laravel hiện yêu cầu PHP 8.3+; kiểm tra phiên bản khi tạo dự án
+
+Cơ sở dữ liệu
+MySQL (có sẵn trong Laragon)
+Dữ liệu quan hệ rõ ràng: đội, giải, trận, bảng xếp hạng
+
+Giao diện
+Blade + Tailwind CSS (qua Vite), SVG bracket vẽ bằng Blade/JavaScript thuần
+Đủ nhẹ, không cần SPA riêng
+
+Kiểm thử
+PHPUnit (php artisan test)
+Kiểm thử luật thể thức: SeasonSimulationTest, MatchEngineTest, SwissFormatTest, DcgiSwissFormatTest, DoubleEliminationFormatTest, GroupDrawTest, ChampionshipPointsServiceTest, MonteCarloTest, SimulationAccuracyTest...
+
+Quản lý mã nguồn
+Git
+Theo dõi từng giai đoạn
+
+
+Các bước dựng môi trường
+Cài Laragon, bật Apache và MySQL. Kiểm tra bản PHP đáp ứng yêu cầu của Laravel; cài Composer, Node.js nếu chưa có.
+Mở Terminal của Laragon, vào thư mục www và tạo dự án: composer create-project laravel/laravel lol-simulator
+Laragon tự tạo virtual host lol-simulator.test (bật Auto Virtual Hosts trong Menu → Preferences nếu chưa có).
+Tạo database lol_simulator trong HeidiSQL hoặc phpMyAdmin của Laragon.
+Sửa file .env: DB_CONNECTION=mysql, DB_DATABASE=lol_simulator, DB_USERNAME=root, DB_PASSWORD để trống (mặc định Laragon).
+Chạy php artisan migrate, npm install và npm run dev; mở http://lol-simulator.test kiểm tra.
+4. Kiến trúc hệ thống
+Hệ thống chia thành các lớp để mỗi thể thức là một module độc lập, dễ thêm hoặc sửa:
+Models và Migrations (Eloquent): Region, Team, Player, Tournament, Simulation, Stage, StageTeam, GameMatch, MatchGame, Standing, Qualification, ChampionshipPoint, ChampionshipPointRule, MonteCarloRun, MonteCarloResult, User (có cột role).
+Match Engine (app/Simulation/MatchEngine.php): công thức Elo, mô phỏng Bo1/Bo3/Bo5, tính xác suất series (seriesProbabilities), shuffle có seed (Random\Engine\Mt19937).
+Format Services (Strategy pattern, implements Contracts\StageFormat): RoundRobinFormat, DoubleEliminationFormat (7 biến thể), GroupDrawFormat (First Stand), PlayInFormat, SwissFormat (Worlds), KnightsRivalsFormat, RegionalFinalsFormat, SingleEliminationFormat, PoolDrawFormat (EWC), GslGroupFormat (EWC), DcgiSwissFormat.
+Rules: TieBreaker (hiệu số ván → đối đầu), ChampionshipPointsService (recordFinalSplit, recordLplSplit, recordLcpSplit, getTotalPointsByRegion).
+Season Orchestrator (app/Simulation/SeasonOrchestrator.php): điều phối Lock-in → Split 1 → First Stand → Split 2 → MSI → EWC → Split 3 → Worlds + DCGI (song song) và chuyển suất giữa các giải; hỗ trợ runFullSeason và runNextStep (chạy từng giải trên giao diện, sub-seed xác định = seed + stepIndex * 100003).
+Controllers: AuthController (đăng nhập/đăng ký/đăng xuất, middleware guest/auth), SimulationController (trang chủ, trang khu vực, trang quốc tế, lịch sử trận, tạo/xóa/chạy từng bước mô phỏng), TeamController (danh sách đội, so sánh hai đội, sửa rating cho admin), PlayerController (CRUD tuyển thủ), StatisticsController (thống kê Monte Carlo, chạy/kiểm tra tiến độ Monte Carlo) — các route quản lý được bảo vệ bởi middleware auth + admin (EnsureAdmin).
+Artisan Commands: lol:simulate (chạy mô phỏng từ dòng lệnh, Monte Carlo với --monte-carlo=N, --seed, --persist), phục vụ kiểm thử và Monte Carlo.
+Jobs: RunMonteCarloJob (chạy Monte Carlo nền qua queue, cập nhật tiến độ vào monte_carlo_runs), MonteCarloRunner.
+Quy ước: các sơ đồ nhánh (bracket) được mô tả bằng dữ liệu (bảng ghép cặp theo seed và các biến thể trong DoubleEliminationFormat) thay vì viết cứng logic, để tái sử dụng giữa LCK, LPL, LEC, LCS, LCP, CBLOL, MSI, EWC và Worlds.
+Cấu trúc thư mục thực tế
+app/
+  Models/            Region, Team, Player, Tournament, Simulation, Stage, StageTeam, GameMatch, MatchGame, Standing, Qualification, ChampionshipPoint, ChampionshipPointRule, MonteCarloRun, MonteCarloResult, User
+  Simulation/
+    MatchEngine.php        Elo, Bo1/Bo3/Bo5, seriesProbabilities, shuffle
+    MonteCarloRunner.php   Chạy N mùa và tổng hợp kết quả
+    SeasonOrchestrator.php runFullSeason, runNextStep
+    Contracts/StageFormat.php
+    Formats/               RoundRobin, DoubleElimination (7 biến thể), GroupDraw, PlayIn, Swiss, KnightsRivals, RegionalFinals, SingleElimination, PoolDraw, GslGroup, DcgiSwiss
+    Rules/                 TieBreaker, ChampionshipPointsService
+  Console/Commands/SimulateSeason.php (lol:simulate)
+  Jobs/RunMonteCarloJob.php
+  Http/Controllers/       Auth, Simulation, Team, Player, Statistics
+  Http/Middleware/EnsureAdmin.php
+database/
+  migrations/ 19 file migration
+  sql/schema.sql, sql/seed.sql   Tạo schema và seed 64 đội, 9 giải, bảng Championship Points
+  seeders/LolSimulatorSeeder.php  Chạy seed.sql (hỗ trợ MySQL và SQLite cho test)
+resources/views/           layouts/app, simulations (index, regional, international, matches), teams (index, compare), players, statistics, auth, partials (svg_bracket, match_card, team-badge)
+tests/Feature, tests/Unit   Kiểm thử thể thức và luồng mùa giải
+routes/web.php             Route công khai + nhóm route admin
+
+5. Thiết kế cơ sở dữ liệu
+Bảng
+Cột chính
+Vai trò
+
+regions
+id, code (LCK, LPL...), name, rating
+6 khu vực
+
+teams
+id, region_id, code, name, rating, is_guest
+58 đội chính + 6 đội khách mời Lock-in (is_guest = 1), rating lấy từ Phần I
+
+users
+id, name, email, password, role (admin/user)
+Tài khoản; chỉ admin được quản lý mô phỏng, rating, tuyển thủ, Monte Carlo
+
+tournaments
+id, code (LI, SPLIT1, FIRST_STAND, SPLIT2, MSI, EWC, SPLIT3, WORLDS, DCGI), name, is_international
+9 giải của mùa giải
+
+simulations
+id, seed, status (pending/running/finished/failed), monte_carlo_run_id, created_at
+Mỗi lần chạy mô phỏng (tái lập 100% kết quả bằng seed)
+
+stages
+id, simulation_id, tournament, region_id (null nếu quốc tế), name, format (ROUND_ROBIN, DOUBLE_ELIM, SINGLE_ELIM, SINGLE_ELIM_64, GROUP_GSL, SWISS, DCGI_SWISS, KNIGHTS_RIVALS, PLAY_IN, REGIONAL_FINALS), stage_order
+Từng giai đoạn của mùa giải
+
+stage_teams
+stage_id, team_id, seed, group_name, source
+Đội tham dự, hạt giống, nhóm (Ascend/Nirvana/Legend/Rise, Pool 1–4, Nhánh A/B) và nguồn suất
+
+matches
+id, stage_id, round_name, bracket_slot (UB-R1-M1, LB-R2, R1, GRAND-FINAL, FINAL, DSW-...), team_a_id, team_b_id, best_of, score_a, score_b, winner_id, winner_next_slot, loser_next_slot
+Mọi trận đấu, kể cả liên kết tới trận kế tiếp trong bracket
+
+match_games
+id, match_id, game_number, winner_id
+Từng ván trong series Bo3/Bo5 (dùng cho hiển thị và tie-break)
+
+standings
+stage_id, team_id, wins, losses, game_wins, game_losses, rank_position
+Bảng xếp hạng vòng bảng và thứ hạng chung cuộc bracket
+
+qualifications
+id, simulation_id, team_id, from_stage_id, to_tournament, slot_label (LCK1, LPL2, ASCEND, NIRVANA, LEGEND, RISE, Pool 1...)
+Ghi lại suất đi tiếp giữa các giải
+
+championship_points
+simulation_id, team_id, split, points
+Điểm từng split, cộng dồn để xếp seed Worlds và DCGI
+
+championship_point_rules
+region_id, split, phase (FINAL, REGULAR, PLAYOFF), place_from, place_to, points, game_point_multiplier, is_aq
+Bảng điểm theo hạng của từng khu vực (LCP tách điểm vòng bảng REGULAR và Playoffs PLAYOFF với hệ số Game Point 1/2/3 theo split); is_aq đánh dấu suất Worlds tự động (AQ)
+
+monte_carlo_runs
+id, label, num_simulations, progress, base_seed, status, config
+Một lượt chạy Monte Carlo (chạy nền qua queue, theo dõi tiến độ)
+
+monte_carlo_results
+run_id, team_id, tournament, appearances, titles, placement_sum, ...
+Kết quả tích lũy mỗi đội sau N mùa (số lần vô địch, hạng trung bình)
+
+v_match_history (view)
+Chi tiết trận kèm tên đội, giải, khu vực
+Trang lịch sử trận và API hiển thị
+
+players
+id, team_id, nickname, full_name, role, is_starter, photo_path
+Tuyển thủ nhập trên web, chỉ để hiển thị, không ảnh hưởng rating
+
+
+Ghi chú thiết kế: các migration có kèm chỉ mục hiệu năng (add_performance_indexes) và view v_match_history; trường winner_next_slot và loser_next_slot giúp mô tả Double Elimination như một đồ thị trận đấu; khi một trận kết thúc, hệ thống chỉ cần đẩy đội thắng và đội thua vào đúng vị trí tiếp theo.
+6. Bộ máy mô phỏng trận đấu
+6.1. Xác suất thắng
+Dùng công thức Elo với rating của từng đội trong Phần I. Xác suất đội A thắng một ván đấu với đội B:
+P(A thắng 1 ván) = 1 / (1 + 10 ^ ((rating_B - rating_A) / 400))
+
+6.2. Bo1, Bo3, Bo5
+Mô phỏng từng ván: lặp lấy số ngẫu nhiên và so với P cho đến khi một đội đủ số ván thắng (1, 2 hoặc 3); mỗi ván được lưu vào bảng match_games.
+Lưu tỷ số từng trận (ví dụ 2-1) để phục vụ tie-break theo hiệu số ván thắng/thua.
+Dùng bộ sinh số ngẫu nhiên có seed (Random\Engine\Mt19937) để một lần chạy có thể tái hiện chính xác; chạy từng bước dùng sub-seed = seed + thứ tự giải * 100003 nên kết quả từng giải xác định.
+6.3. Rating giữ nguyên
+Rating của mỗi đội lấy từ Phần I và giữ nguyên trong cả mùa giải, không cập nhật sau mỗi trận (trừ khi admin chủ động sửa trên web), nên xác suất thắng chỉ phụ thuộc vào cặp đội đối đầu và kết quả ngẫu nhiên.
+6.4. Xếp hạng và tie-break
+Thắng 1 điểm, thua 0 điểm. Khi bằng điểm, xét lần lượt: hiệu số ván thắng/thua → thành tích đối đầu → trận tie-break (mô phỏng thêm một trận).
+6.5. So sánh hai đội
+Vì rating cố định nên xác suất của từng tỷ số tính trực tiếp bằng công thức (MatchEngine::seriesProbabilities), không cần mô phỏng. Gọi p là xác suất đội A thắng một ván (công thức mục 6.1):
+Bo1: P(A thắng) = p
+Bo3: P(2-0) = p^2          P(2-1) = 2 p^2 (1-p)
+      P(A thắng Bo3) = p^2 (3 - 2p)
+Bo5: P(3-0) = p^3          P(3-1) = 3 p^3 (1-p)     P(3-2) = 6 p^3 (1-p)^2
+      P(A thắng Bo5) = P(3-0) + P(3-1) + P(3-2)
+(tỷ số đội B thắng tính tương tự, đổi p thành 1-p)
+
+7. Các module thể thức
+Module
+Nội dung cài đặt
+Dùng ở
+
+RoundRobinFormat
+Sinh lịch vòng tròn 1, 2 hoặc 3 lượt; số trận kiểm chứng được (10 đội: 45 trận; 14 đội: 91 trận; 8 đội: 28 trận một lượt)
+Split 1, Split 2, Split 3 mọi khu vực
+
+DoubleEliminationFormat
+7 biến thể chọn bằng option variant: de_8_standard (8 đội chuẩn), de_6_bye (Seed 1–2 đặc cách), de_6_lb_start (Seed 5–6 bắt đầu ở nhánh thua), de_6_lcp (LCP: vòng 1 loại trực tiếp rồi 4 đội Double Elim), de_lck_split2 (LCK Split 2 Round 1–5 + Grand Final), de_8_lpl_split3 (LPL Split 3: Seed 1–2 vào bán kết nhánh thắng, Seed 7–8 bắt đầu nhánh thua), de_4_playin (Play-In Worlds); có re-seeding động cho các bracket 6/8 đội có đặc cách
+Playoffs khu vực, Knockout LPL, MSI, Worlds Play-In
+
+PlayInFormat
+Play-In LCK Split 3: trận 1 Legend 5 vs Rise 1 (thắng vào Playoffs), trận 2 Rise 2 vs Rise 3 (thua bị loại), trận 3 đội thua trận 1 vs đội thắng trận 2 (thắng vào Playoffs); Bo5
+LCK Split 3
+
+TwoGroupDrawFormat (GroupDrawFormat)
+drawTwoGroups: chia 8 đội vào 2 bảng với ràng buộc cùng khu vực và hạt giống (LCK1–LPL2, LCK2–LPL1, Pool 2 khác khu vực), thử lại cho tới khi hợp lệ; run: GSL Double Elimination Bo5, 2 đội mỗi bảng vào Knockout
+First Stand
+
+SwissFormat
+Worlds Swiss 16 đội: Pool 1–4, vòng 1 ghép Pool 1–4 và Pool 2–3 (Bo1, không cùng khu vực), các vòng sau ghép cặp cùng thành tích không gặp lại; trận quyết định đi tiếp hoặc bị loại Bo3, còn lại Bo1; kết quả trả về qualified_3_0 (2), qualified_3_1 (3), qualified_3_2 (3) và eliminated
+Worlds
+
+KnightsRivalsFormat
+mode split2: 4 trận liên nhóm Bo5 (Ascend 5–8 vs Nirvana 4–1), 4 đội thắng vào Knockout. mode split3: 4 đội (Ascend 7–8, Nirvana 1–2) Double Elim chọn 2
+LPL Split 2, Split 3
+
+ChampionshipPointsService
+recordFinalSplit (LCK, LPL, LEC, LCS, CBLOL: điểm theo hạng chung cuộc, ô trống tính 0); recordLcpSplit (LCP: điểm vòng bảng REGULAR = điểm hạng 7→0 + Game Point (game_wins) × hệ số 1/2/3 theo split, cộng điểm PLAYOFF); getTotalPointsByRegion (cộng dồn 3 split, bằng điểm xét thứ hạng Split 3 rồi rating) dùng để xếp seed Worlds và DCGI
+LCK, LPL, LCP, LEC, LCS, CBLOL
+
+RegionalFinalsFormat
+Top 3–6 theo Championship Points còn lại: Round 1 (Top 3 vs Top 4, thắng đi Worlds seed 3), Round 2 (Top 5 vs Top 6, thắng vào Final), Final Round (thua Round 1 vs thắng Round 2, thắng đi Worlds seed 4); Bo5
+LPL Split 3
+
+DcgiSwissFormat
+12 đội, 4 vòng; vòng 1 Bo1 ghép ngẫu nhiên không cùng khu vực; vòng 2–4 Bo3, không gặp lại đối thủ cũ, ghép theo thành tích; thắng 2 trận đi tiếp; vòng 3: ba đội 0-2 đấu vòng tròn Bo3, nếu cả ba cùng 1-1 thì xét hiệu số ván, vẫn bằng nhau thì bốc thăm thứ tự rồi đấu loại Bo3; đội tốt nhất được tính 1 trận thắng (reset 1-2) và vào vòng 4; vòng 4 đội 1-2 phải thắng để đi tiếp (thua là bị loại)
+DCGI
+
+SingleEliminationFormat
+8 đội Bo5 theo các cặp khai báo sẵn: mode first_stand (chung kết chéo A1–B2, B1–A2), mode worlds (Knockout Worlds/EWC), mode dcgi; Worlds: 2 đội 3-0 ghép 2 đội 3-2 ở hai nửa nhánh khác nhau, 4 đội còn lại ghép 2 cặp; EWC: bốc thăm 4 nhất bảng gặp 4 nhì bảng; DCGI: các đội 2-0 ưu tiên gặp các đội 2-2
+Knockout Worlds, Playoffs EWC, Knockout DCGI, Knockout First Stand
+
+PoolDrawFormat
+drawGroups: bốc thăm 4 bảng 4 đội từ 4 pool cho EWC, mỗi bảng 1 đội mỗi pool, hai đội cùng khu vực không chung bảng (thử lại tới khi hợp lệ, tối đa 5000 lần)
+EWC
+
+GslGroupFormat
+Bảng 4 đội: vòng 1 ghép Pool 1–Pool 4 và Pool 2–Pool 3; vòng 2 gồm trận hai đội thắng và trận hai đội thua; trận quyết định giữa đội thua nhánh thắng và đội thắng nhánh thua; tất cả Bo3; 2 đội mỗi bảng vào Playoffs
+EWC
+
+
+Suất Worlds của LCK, LPL, LEC, LCS, LCP và CBLOL
+AQ (Automatic Qualification) là suất Worlds tự động theo thứ hạng Split 3 (vô địch và á quân của LCK, LPL, LEC, LCS, LCP; vô địch của CBLOL). Các suất còn lại xét theo Championship Points cộng dồn (bằng điểm thì xét thứ hạng Split 3, rồi rating):
+LCK: vô địch Split 3 là LCK1 (AQ), á quân là LCK2 (AQ), LCK3 và LCK4 là hai đội có tổng Championship Points cao nhất (không tính hai đội trên).
+LPL: vô địch Split 3 là LPL1 (AQ), LPL2 là đội có tổng Championship Points cao nhất (không tính vô địch), LPL3 và LPL4 do Regional Finals (Top 3–6 CP còn lại) quyết định.
+LEC: vô địch Split 3 là LEC1 (AQ), á quân là LEC2 (AQ), LEC3 là đội có tổng Championship Points cao nhất (không tính hai đội trên) — đi Play-In Worlds.
+LCS: giống LEC (LCS1, LCS2 AQ; LCS3 theo CP — đi Play-In Worlds).
+LCP: giống LEC (LCP1, LCP2 AQ; LCP3 theo CP — đi Play-In Worlds).
+CBLOL: vô địch Split 3 là CBLOL1 (AQ — vào thẳng Swiss), CBLOL2 là đội có tổng Championship Points cao nhất (không tính vô địch) — đi Play-In Worlds.
+Suất DCGI
+DCGI có 12 đội, chạy song song và độc lập với Worlds. Hạt giống DCGI xếp theo Championship Points cộng dồn của các đội chưa vào Worlds; bằng điểm thì xét thành tích Split 3 (rồi rating):
+LPL và LCK: 3 đội mỗi khu vực.
+LCS và LEC: 2 đội mỗi khu vực.
+LCP: 1 đội.
+CBLOL: 1 đội.
+Suất EWC
+EWC diễn ra sau MSI và trước Split 3, không dùng và không cộng Championship Points. 16 đội chỉ xác định theo thứ hạng chung cuộc Split 2 Play-off (hạng podium suy ra từ bracket Double Elim: đội bị loại càng muộn hạng càng cao):
+Vô địch MSI: 1 đội, xếp Pool 1 với tư cách MSI 2026. Đội này không còn được tính là hạt giống của khu vực mình; các hạt giống của khu vực lấy từ các đội xếp hạng kế tiếp ở Split 2, nên tổng vẫn đủ 16 đội.
+LCK, LPL, LCP: 3 hạt giống mỗi khu vực (LCK1–3, LPL1–3, LCP1–3).
+LEC, LCS, CBLOL: 2 hạt giống mỗi khu vực (LEC1–2, LCS1–2, CBLOL1–2).
+Pool: Pool 1: MSI 2026, LCK1, LPL1, LCP1. Pool 2: LCK2, LPL2, LEC1, LCS1. Pool 3: LCK3, LPL3, LEC2, LCP2. Pool 4: LCS2, LCP3, CBLOL1, CBLOL2.
+Playoffs: bốc thăm sao cho 4 đội nhất bảng (Nhóm 1) gặp 4 đội nhì bảng (Nhóm 2).
+8. Luồng điều phối mùa giải
+SeasonOrchestrator chạy tuần tự, mỗi giải chạy trong một transaction và lưu kết quả vào database trước khi sang giải sau:
+Tạo simulation với seed (random_int hoặc seed người dùng nhập) và nạp 64 đội (58 chính + 6 khách mời).
+Lock-in 2026 (LI): bốc thăm ngẫu nhiên 64 đội, chạy Single Elimination 6 vòng, không cấp suất và không tính điểm.
+Split 1: chạy 6 khu vực (vòng bảng + Playoffs theo biến thể riêng), ghi suất First Stand (LCK 2, LPL 2, mỗi khu vực còn lại 1) và Championship Points.
+First Stand: bốc thăm có ràng buộc, chạy 2 bảng GSL Bo5 và Knockout, ghi kết quả.
+Split 2: LCK (vòng bảng 2 lượt + Playoffs R1–R5), LPL (Ascend/Nirvana + Knights Rivals + Knockout), LEC/LCS/LCP/CBLOL; ghi suất MSI và Championship Points; ghi nhóm Split 3 cho LCK (Legend/Rise) và LPL (Ascend/Nirvana).
+MSI: 8 đội, bốc thăm 2 nửa nhánh có ràng buộc rồi Double Elimination Bo5.
+EWC: xác định 16 đội theo Split 2 Play-off (vô địch MSI không còn là hạt giống khu vực), bốc thăm 4 bảng, vòng bảng GSL Bo3 rồi Playoffs Bo5; không ảnh hưởng Championship Points.
+Split 3: chạy từng khu vực, tính Championship Points, Play-In (LCK), Regional Finals (LPL), ghi suất Worlds (LCK1–4, LPL1–4, LEC1–3, LCS1–3, LCP1–3, CBLOL1–2).
+Worlds: Play-In → Swiss → Knockout, xác định nhà vô địch thế giới. DCGI chạy sau đó trong cùng mùa (song song về logic, độc lập với Worlds — chỉ phụ thuộc kết quả Split 3 và Championship Points).
+Tổng hợp thống kê; nếu chạy Monte Carlo thì lặp lại N lần và ghi xác suất vô địch (MonteCarloRunner / RunMonteCarloJob).
+Chế độ chạy: một lần toàn bộ (php artisan lol:simulate hoặc nút trên web) hoặc từng bước trên giao diện (nút Chạy bước tiếp theo cho từng giải: Lock-in → Split 1 → ... → DCGI).
+9. Giao diện người dùng
+Trang
+Route
+Nội dung
+
+Đăng nhập / Đăng ký
+/login, /register
+Tài khoản người dùng; middleware guest/auth; đăng xuất POST /logout
+
+Trang chủ
+/ (SimulationController@index)
+Danh sách mô phỏng (seed, trạng thái), tạo mô phỏng mới (nhập seed hoặc ngẫu nhiên), nút chạy toàn bộ hoặc từng bước (admin); xem kết quả từng giải
+
+Giải khu vực
+/simulations/{id}/regional
+Bảng xếp hạng vòng bảng, bracket Playoffs vẽ bằng SVG (partial svg_bracket, bấm vào trận để xem tỷ số), nhà vô địch, suất đi tiếp
+
+Giải quốc tế
+/simulations/{id}/international
+Lock-in, First Stand, MSI, EWC, Worlds, DCGI: bảng đấu, bracket, kết quả Swiss
+
+Lịch sử trận
+/simulations/{id}/matches
+Lọc theo giải, khu vực, đội; xem tỷ số và từng ván (match_games) qua view v_match_history
+
+Danh sách đội
+/teams
+64 đội theo khu vực, rating; admin sửa rating (PATCH /teams/{team}/rating) trước khi chạy
+
+So sánh hai đội
+/compare
+Chọn hai đội, hiện xác suất thắng Bo1, Bo3, Bo5 và xác suất từng tỷ số (seriesProbabilities)
+
+Tuyển thủ
+/players
+Xem đội hình từng đội; admin thêm, sửa, xóa tuyển thủ trực tiếp trên web (chỉ hiển thị, không ảnh hưởng rating)
+
+Thống kê
+/statistics
+Monte Carlo: tạo lượt chạy (chạy nền qua queue, theo dõi tiến độ qua /statistics/monte-carlo/{run}/status), xác suất vô địch, số lần vô địch, hạng trung bình, so sánh sức mạnh theo khu vực
+
+
+9.1. Bracket SVG tương tác
+Vòng Playoffs (Double Elimination), Knockout của Worlds/DCGI/EWC/First Stand và nhánh đấu MSI được vẽ thành sơ đồ nhánh đấu bằng SVG (partial svg_bracket.blade.php) thay vì bảng chữ. Mỗi ô trận là một nút bấm để xem chi tiết tỷ số.
+Nguồn dữ liệu
+Bảng matches: round_name, bracket_slot, team_a_id, team_b_id, best_of, score_a, score_b, winner_id, winner_next_slot, loser_next_slot. Hai cột next_slot cho biết đội thắng và đội thua đi tiếp vào ô nào, nên đường nối được vẽ trực tiếp từ dữ liệu.
+Bảng teams: code, name để hiển thị mã đội trong ô trận.
+Controller nạp trận của một stage (group theo bracket_slot) và Blade vẽ SVG; mỗi ô trận là link/view chi tiết, dữ liệu đã có sẵn khi render (không cần API riêng).
+Cách vẽ bằng SVG
+Mỗi trận là một nhóm <g> gồm khung chữ nhật và hai dòng đội (mã đội, tỷ số); đội thắng in đậm.
+Đường nối dựa trên winner_next_slot và loser_next_slot.
+Trận chưa diễn ra hoặc chưa biết đội hiển thị "TBD".
+SVG dùng viewBox để co giãn; bracket rộng thì cuộn ngang trong khung riêng, không làm trang cuộn ngang.
+Phạm vi đã làm
+Bracket cho các bracket loại trực tiếp (6 đội, 8 đội, 64 đội Lock-in) và các bảng GSL/Swiss hiển thị dạng bảng theo thành tích.
+Swiss của Worlds và DCGI hiển thị bằng bảng đội theo thành tích (3-0, 3-1, 3-2, 2-3, 1-3, 0-3; DCGI: 2-0, 2-1, 1-2, 0-2), không dùng bracket SVG.
+Kiểm thử: mọi trận (trừ chung kết) có đúng một đường đội thắng; các ô không chồng nhau; tỷ số hiển thị khớp database.
+10. Lộ trình thực hiện (đã hoàn thành)
+Giai đoạn
+Công việc
+Kết quả bàn giao
+Trạng thái
+
+1. Chuẩn bị
+Cài Laragon, tạo dự án Laravel, cấu hình database, quản lý Git
+Dự án chạy được tại lol-simulator.test
+Hoàn thành
+
+2. Dữ liệu
+Migration (19 file), seed 6 khu vực, 58 đội chính + 6 đội khách mời kèm rating, 9 giải, bảng Championship Points (database/sql/schema.sql + seed.sql)
+Database có dữ liệu mẫu
+Hoàn thành
+
+3. Match Engine
+Công thức Elo, Bo1/Bo3/Bo5 + match_games, seed ngẫu nhiên (Mt19937), unit test
+MatchEngine có test
+Hoàn thành
+
+4. Vòng bảng
+RoundRobinFormat 1/2/3 lượt, bảng xếp hạng, tie-break
+Split 1 của 6 khu vực chạy được vòng bảng
+Hoàn thành
+
+5. Playoffs
+DoubleEliminationFormat 7 biến thể (6/8 đội, đặc cách, LCK Split 2, LPL Split 3, Play-In)
+Có nhà vô địch Split 1 và suất First Stand
+Hoàn thành
+
+6. Giải quốc tế
+Bốc thăm có ràng buộc, First Stand, MSI, EWC (GSL và Playoffs)
+First Stand, MSI và EWC chạy trọn vẹn
+Hoàn thành
+
+7. Split 2 và Split 3
+Thể thức riêng từng khu vực, Championship Points cho 6 khu vực (kèm LCP Game Point), Play-In LCK, Regional Finals LPL
+Hai Split hoàn chỉnh
+Hoàn thành
+
+8. Worlds và DCGI
+Play-In, Swiss, Knockout; DCGI (Swiss 12 đội, Knockout loại trực tiếp)
+Chạy trọn vẹn một mùa giải
+Hoàn thành
+
+9. Giao diện
+Các trang mục 9; bracket SVG; so sánh hai đội; quản lý tuyển thủ; đăng nhập/phân quyền admin
+Giao diện dùng được
+Hoàn thành
+
+10. Hoàn thiện
+Monte Carlo (queue + tiến độ), thống kê tích lũy, kiểm thử tổng (php artisan test)
+Bản nộp
+Hoàn thành
+
+
+11. Kiểm thử
+Unit/Feature test bằng PHPUnit (php artisan test): MatchEngineTest, DoubleEliminationFormatTest, GroupDrawTest, SwissFormatTest, DcgiSwissFormatTest, ChampionshipPointsServiceTest, MonteCarloTest, SeasonSimulationTest, SimulationAccuracyTest, AuthAndAuthorizationTest.
+Đếm trận: vòng tròn 10, 14, 8 đội cho đúng 45, 91, 28 trận (một lượt); nhân đôi hoặc ba khi 2 hoặc 3 lượt; Lock-in 64 đội cho đúng 63 trận.
+Bất biến bracket: mỗi đội chỉ thua tối đa 2 trận trong Double Elimination; mỗi trận có đúng một đội thắng; số đội vô địch là một.
+Ràng buộc bốc thăm: First Stand (LCK1–LPL2, LCK2–LPL1, Pool 2 khác khu vực), MSI (hai nửa nhánh tách seed cùng khu vực) và EWC (mỗi bảng 1 đội mỗi pool, không cùng khu vực) được kiểm tra trong GroupDrawTest.
+Swiss: không đội nào gặp lại đối thủ cũ; kết quả cuối có đúng 2 đội 3-0, 3 đội 3-1, 3 đội 3-2 và 8 đội bị loại.
+Chuyển suất: số suất vào First Stand, MSI, EWC, Worlds, DCGI khớp với Phần I; đội khách mời (is_guest) chỉ xuất hiện ở Lock-in.
+Championship Points: cộng dồn đúng 3 split; bằng điểm thì xét thứ hạng Split 3 rồi rating; các suất AQ (LCK1–2, LPL1, LEC1–2, LCS1–2, LCP1–2, CBLOL1) không trùng đội đã chọn theo CP.
+So sánh hai đội: tổng xác suất các tỷ số của một series bằng 1; hai chiều A-B và B-A cộng lại bằng 1.
+DCGI: Swiss 12 đội cho đúng 8 đội đi tiếp và 4 đội bị loại; vòng 1 không có hai đội cùng khu vực; không có cặp gặp lại; số đội mỗi khu vực đúng theo hạt giống (LPL 3, LCK 3, LCS 2, LEC 2, LCP 1, CBLOL 1) và không trùng đội đã vào Worlds.
+EWC: đủ 16 đội; mỗi bảng đúng 1 đội mỗi pool và không có hai đội cùng khu vực; mỗi bảng GSL có đúng 2 đội vào Playoffs; mọi trận Playoffs là nhất bảng gặp nhì bảng.
+Tái lập: cùng một seed cho 100% cùng kết quả (toàn mùa và từng bước).
+Hợp lý thống kê: đội có rating cao hơn thắng nhiều hơn khi chạy Monte Carlo.
+12. Các điểm đã chốt và đã triển khai
+Rating: giữ nguyên trong cả mùa giải, không cập nhật sau mỗi trận (mục 6.3); admin có thể sửa rating trên web trước khi chạy.
+Mức mô phỏng: cấp độ trận (Bo1, Bo3, Bo5 và tỷ số), không mô phỏng pick/ban hay chỉ số từng ván.
+Lock-in 2026: giải mở đầu mùa với 64 đội (58 chính + 6 khách mời), Single Elimination, không cấp suất và không tính Championship Points.
+Championship Points của LPL: các hạng 9–14 tính 0 điểm (ô trống tính 0).
+Swiss (Worlds): 16 đội, Pool 1–4; thắng 3 trận đi tiếp, thua 3 trận bị loại; ghép cặp cùng thành tích, không gặp lại; vòng 1 không cùng khu vực và ghép Pool 1–4, Pool 2–3; trận quyết định Bo3, còn lại Bo1; 8 đội vào Knockout (2 đội 3-0, 3 đội 3-1, 3 đội 3-2).
+Bốc thăm Pool 1 và Pool 2: First Stand và MSI dùng chung drawTwoGroups với các ràng buộc giống nhau (LCK1–LPL2, LCK2–LPL1, Pool 2 khác khu vực).
+Championship Points của LCK, LEC, LCS, CBLOL (và LPL): cộng dồn điểm Split 1, 2, 3 theo bảng điểm hạng chung cuộc; bằng điểm thì xét thứ hạng Split 3 rồi rating.
+AQ (Automatic Qualification): suất Worlds tự động theo thứ hạng Split 3. LCK, LPL, LEC, LCS, LCP: vô địch và á quân; CBLOL: vô địch.
+Game Point của LCP: là số trận thắng ở vòng bảng (game_wins); điểm vòng bảng = điểm theo hạng (7→0) + Game Point × hệ số 1, 2, 3 theo Split 1, 2, 3, cộng thêm điểm Playoffs (PLAYOFF).
+DCGI: hạt giống xếp theo Championship Points của các đội chưa vào Worlds, bằng điểm xét thành tích Split 3 (rồi rating); DCGI chạy độc lập với Worlds; vòng tròn 3 đội 0-2 là Bo3, nếu cả ba cùng 1-1 thì xét hiệu số ván rồi bốc thăm thứ tự đấu loại Bo3; đội thắng vào vòng 4 với thành tích 1-2 (tính 1 trận thắng).
+EWC: diễn ra sau MSI và trước Split 3, đủ 16 đội theo Split 2 Play-off (đội vô địch MSI không còn là hạt giống khu vực, các hạt giống dịch lên); vòng bảng GSL Bo3 (vòng 1 ghép Pool 1–4, Pool 2–3), Playoffs Bo5 bốc thăm nhất bảng gặp nhì bảng; chỉ dựa trên thành tích Split 2, không dùng và không ảnh hưởng Championship Points.
+Tuyển thủ: chỉ hiển thị, không ảnh hưởng rating; admin nhập trực tiếp trên web và lưu trong database.
+Phân quyền: tài khoản thường chỉ xem; admin (cột role trong users, middleware EnsureAdmin) mới được tạo/xóa mô phỏng, chạy từng bước, sửa rating, quản lý tuyển thủ và chạy Monte Carlo.
+Thứ tự làm: LCK trước, sau đó tái sử dụng khung (biến thể bracket) cho các khu vực khác.
+13. Kết quả đạt được
+Một ứng dụng Laravel chạy trên Laragon, mô phỏng trọn một mùa giải LMHT 2026 từ Lock-in 2026 đến Worlds và DCGI theo đúng thể thức ở Phần I, có giao diện xem bảng xếp hạng và bracket SVG, có phân quyền admin, có thể lặp lại kết quả bằng seed và có thống kê xác suất vô địch qua Monte Carlo (chạy nền theo dõi tiến độ).
+
